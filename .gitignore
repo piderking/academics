@@ -5,6 +5,7 @@ temp_uploads/
 *.log
 .DS_Store
 Thumbs.db
+*.ini
 node_modules/
 .notebook_index.db*
 .env
