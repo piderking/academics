@@ -1,6 +1,6 @@
 ﻿Local Here(
 	(table1 = New Table(
-		"Data Spread Sheet - Group-School-Census-Data-500-Highschoolers",
+		"Data Spread Sheet - Group-School-Census-Data-500-Highschoolers 3",
 		Add Rows( 500 ),
 		New Script(
 			"Source",
@@ -722,12 +722,11 @@
 		)
 	)) << Run Formulas;
 	table1 << Tabulate(
-		Show Control Panel( 0 ),
 		Add Table(
 			Column Table( Grouping Columns( :Prefers_Energy_Drink ) ),
 			Row Table(
 				Analysis Columns( :Sleep_Hours_Schoolnight ),
-				Statistics( Mean )
+				Statistics( Std Dev, Mean, N )
 			),
 			Row Table( Statistics( N ) )
 		)
