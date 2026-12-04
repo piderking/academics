@@ -1,0 +1,17 @@
+{
+  "id": "memo-1796417521565",
+  "title": "STATS-1510 - 12.4.26",
+  "dateCreated": "2026-12-04T20:52:01.565Z",
+  "duration": 2924,
+  "audioFileName": "audio-1796417521261-420529.webm",
+  "audioPath": "G:\\My Drive\\Academics\\recordings\\audio-1796417521261-420529.webm",
+  "audioUrl": "/api/recordings/audio/audio-1796417521261-420529.webm",
+  "status": "error",
+  "speakers": [
+    "Speaker 1"
+  ],
+  "segments": [],
+  "linkedTextbooks": [],
+  "notes": "",
+  "transcriptionError": "Unterminated string in JSON at position 21724 (line 392 column 38)"
+}
